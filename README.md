@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的机械方向的校招岗位，共 200 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_mechanical_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,10 +50,10 @@
 
 ## 目录
 
-- [工艺工程师](#工艺工程师)（44）
+- [工艺工程师](#工艺工程师)（45）
 - [机械结构工程师](#机械结构工程师)（31）
 - [机械工程师](#机械工程师)（31）
-- [仿真工程师](#仿真工程师)（20）
+- [仿真工程师](#仿真工程师)（19）
 - [生产制造项目经理](#生产制造项目经理)（9）
 - [机械设备工程师](#机械设备工程师)（6）
 - [机械制图员](#机械制图员)（5）
@@ -108,6 +108,7 @@
 | 苏纳 | 研发工程师（淮安） | 淮安 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173280.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 哈尔滨锅炉厂 | 工艺工程师 | 哈尔滨 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173682.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国工程物理研究院 | 机加工艺技术员（D23）【2027秋招】 | 绵阳 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1192777.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 中国工程物理研究院 | 机加工艺技术员（D09）【2027秋招】 | 绵阳 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1192778.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 机械结构工程师
 
@@ -193,7 +194,6 @@
 | 上海振华重工 | 2027届科技研发岗 （结构设计与仿真方向）(J49493) | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200677.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E4%BB%BF%E7%9C%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 安徽巨一科技 | 27届校招—博士专项招聘 | — | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1196325.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E4%BB%BF%E7%9C%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 徐工 | 仿真工程师 | — | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194912.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E4%BB%BF%E7%9C%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国电气装备集团 | 研发工程师（仿真方向） | 西安 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1185452.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E4%BB%BF%E7%9C%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 宸微设备科技 | 仿真工程师 | 苏州 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192631.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E4%BB%BF%E7%9C%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国化工集团曙光橡胶工业研究设计院 | 力学与仿真研究岗 | 桂林 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1188883.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E4%BB%BF%E7%9C%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 上海发电设备成套设计研究院 | 性能研发岗 | 上海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1186087.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_mechanical_campus&utm_content=%E4%BB%BF%E7%9C%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
