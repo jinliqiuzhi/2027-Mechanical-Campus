@@ -1,11 +1,182 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
     {
-      "id": 1226895,
-      "title": "JMP-Strategic Project Manager",
-      "company": "博世（中国）投资有限公司",
+      "id": 1227345,
+      "title": "北方华创微电子-半导体设备制造技术工程师-2027届校园招聘(J17529)",
+      "company": "北京北方华创微电子装备有限公司",
+      "brand": "北京北方华创微电子装备",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4e0o6Y39T3GhORK8p2aP2t2.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://career.naura.com/campus/detail?jobAdId=c4333e8e-ae7b-43bb-8637-3f705f4555c9",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "机械设计/制造",
+      "category_l3": "工艺工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "机械工程",
+        "机械设计制造及其自动化",
+        "过程装备与控制工程",
+        "智能制造工程",
+        "材料类",
+        "电子信息类",
+        "通信工程",
+        "微电子科学与工程",
+        "自动化",
+        "计算机类",
+        "软件工程",
+        "物流工程",
+        "工业工程"
+      ],
+      "graduation_requirement": "北方华创微电子-半导体设备制造技术工程师-2027届校园招聘(J17529)\n机械设计制造及其自动化、过程装备与控制工程、电气工程、自动化等相关专业,硕士学历应届毕业生；\n机械设计制造及其自动化、过程装备与控制工程、电气工程、自动化等相关专业，硕士研究生学历应届毕业生；\n计算机、通信、电子信息、软件工程、自动化等相关专业，硕士研究生学历应届毕业生\n机械设计制造及其自动化、过程装备与控制工程、电气工程、自动化、机电一体化、材料、微电子等相关专业，硕士研究生学历应届毕业生；\n机械工程、智能制造工程、工业工程、控制科学与工程、自动化、计算机、软件工程、电子信息、物流工程等相关专业，硕士研究生学历应届毕业生；",
+      "major_requirement": "机械设计制造及其自动化、过程装备与控制工程、电气工程、自动化等相关专业,硕士学历应届毕业生；\n机械设计制造及其自动化、过程装备与控制工程、电气工程、自动化等相关专业，硕士研究生学历应届毕业生；\n计算机、通信、电子信息、软件工程、自动化等相关专业，硕士研究生学历应届毕业生\n机械设计制造及其自动化、过程装备与控制工程、电气工程、自动化、机电一体化、材料、微电子等相关专业，硕士研究生学历应届毕业生；\n机械工程、智能制造工程、工业工程、控制科学与工程、自动化、计算机、软件工程、电子信息、物流工程等相关专业，硕士研究生学历应届毕业生；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "机械、电气及制造工艺基础",
+        "机械制图",
+        "电气制图",
+        "基本制造流程",
+        "Excel、Word、PPT等常用办公软件",
+        "机械制图或设计软件",
+        "问题分析",
+        "沟通协调",
+        "技术文档编写",
+        "问题闭环能力",
+        "制造工艺和产品装配基础",
+        "工艺路线、BOM及工程变更等相关知识",
+        "数据分析",
+        "跨部门沟通能力",
+        "软件开发语言",
+        "软件开发",
+        "系统设计",
+        "测试验证基础",
+        "计算机应用技术相关基础理论",
+        "需求分析",
+        "调试",
+        "功能验证",
+        "英文口语及书面表达能力",
+        "技术文档、测试记录及项目材料编写能力",
+        "问题解决",
+        "沟通协作",
+        "机械、电气设计规范",
+        "机械、电气制图规范",
+        "制造系统",
+        "生产运作",
+        "自动化",
+        "工业信息化",
+        "生产、工艺、质量和物流等制造业务流程",
+        "业务流程梳理",
+        "方案编写",
+        "数据处理",
+        "Excel、SQL或Python",
+        "工业AI",
+        "机器视觉",
+        "数字孪生",
+        "工业物联网",
+        "智能排产",
+        "自动化装备",
+        "项目推进能力"
+      ],
+      "posted_at": "2026-12-28T10:03:36",
+      "first_seen_at": "2026-12-28T19:09:48.672842",
+      "last_seen_at": "2026-12-28T19:12:18.647559"
+    },
+    {
+      "id": 1227320,
+      "title": "产品工程师（启东）",
+      "company": "上海寰宇物流科技有限公司",
+      "brand": "上海寰宇物流科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4d1f9dzx6rW1ZdXus135MrQ.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233427330729511647",
+      "status": "open",
+      "cities": [
+        "南通"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南通"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "机械设计/制造",
+      "category_l3": "机械工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "机械类",
+        "工业设计",
+        "材料类",
+        "电气类",
+        "电子信息类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，机械类、电气类、电子信息类、材料类、工业设计类等理工科相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CAD",
+        "Solidworks",
+        "大学英语四级以上相当水平",
+        "英文行业技术资料阅读"
+      ],
+      "posted_at": "2026-12-27T16:00:00",
+      "first_seen_at": "2026-12-28T19:07:52.856869",
+      "last_seen_at": "2026-12-28T19:09:14.081582"
+    },
+    {
+      "id": 1226969,
+      "title": "JMP-Strategic Project Manager (HC)",
+      "company": "博世集团",
       "brand": "博世",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
       "company_tags": [
@@ -46,8 +217,8 @@
         "汽车"
       ],
       "majors": [],
-      "graduation_requirement": "Recent Graduates: Currently enrolled in or recently completed a Master's program with demonstrated internship experience involving cross-functional coordination and communication. Must demonstrate strong learning agility, excellent communication skills, and ability to begin internship in Q1 2027.\n应届生：在读研究生或研究生刚毕业，必须拥有涉及协调沟通的实习经历、学习能力强、善于表达和沟通，能够接受 2027 年 Q1 提前到岗实习；",
-      "major_requirement": "硕士学历，理工科优先；0–3 年工作经验：",
+      "graduation_requirement": "This role is designed for recent graduates with substantial multinational corporate internship experience, as well as experienced professionals with demonstrated expertise in large-scale cross-functional project management and cross-cultural collaboration.\nRecent Graduates: Currently enrolled in or recently completed a Master's program with demonstrated internship experience involving cross-functional coordination and communication. Must demonstrate strong learning agility, excellent communication skills, and ability to begin internship in Q1 2027.\n应届生：在读研究生或研究生刚毕业，必须拥有涉及协调沟通的实习经历、学习能力强、善于表达和沟通，能够接受 2027 年 Q1 提前到岗实习；",
+      "major_requirement": "Master's degree in STEM or related field preferred；硕士学历，理工科优先",
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "lt1",
@@ -59,8 +230,11 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
+        "large-scale cross-functional project management",
+        "cross-cultural collaboration",
+        "cross-functional coordination and communication",
         "core project management methodologies",
-        "read and interpret engineering drawings and technical specifications",
+        "engineering drawings and technical specifications",
         "production",
         "quality assurance",
         "laboratory operations",
@@ -69,24 +243,92 @@
         "strategic awareness",
         "risk registers",
         "action item tracking",
-        "collaborate across functions, regions, and cultures",
-        "operating in matrix organizations",
-        "aligning diverse stakeholder interests",
-        "communicating upward",
-        "adapting to multicultural team environments",
-        "English and Mandarin Chinese, both written and oral",
-        "draft meeting minutes, reports, and correspondence in English"
+        "cross-cultural communication",
+        "English",
+        "Mandarin Chinese",
+        "meeting minutes, reports, and correspondence in English"
+      ],
+      "posted_at": "2026-12-26T07:50:10",
+      "first_seen_at": "2026-12-26T20:41:04.125412",
+      "last_seen_at": "2026-12-28T21:21:10.225047"
+    },
+    {
+      "id": 1226895,
+      "title": "JMP-Strategic Project Manager (HC)",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/b135de82-dd9e-41f3-9140-1c0d82ec9973",
+      "status": "open",
+      "cities": [
+        "上海",
+        "芜湖",
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "芜湖"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "机械设计/制造",
+      "category_l3": "生产制造项目经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 3,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "Recent Graduates: Currently enrolled in or recently completed a Master's program with demonstrated internship experience involving cross-functional coordination and communication. Must demonstrate strong learning agility, excellent communication skills, and ability to begin internship in Q1 2027.",
+      "major_requirement": "Master's degree in STEM or related field preferred",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "0–3 years of professional experience",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "项目管理基础方法",
+        "工程图纸与技术规范",
+        "生产、质量、实验室、供应链基础业务逻辑",
+        "风险台账与行动项跟踪表",
+        "中英文口语及书面沟通",
+        "英文会议纪要、汇报材料、邮件撰写",
+        "跨文化、跨部门沟通协调能力",
+        "矩阵式组织",
+        "结构化思维"
       ],
       "posted_at": "2026-12-26T07:50:10",
       "first_seen_at": "2026-12-26T19:10:37.479403",
-      "last_seen_at": "2026-12-27T19:18:58.395284"
+      "last_seen_at": "2026-12-28T19:46:10.507510"
     },
     {
       "id": 1225422,
       "title": "机械设计岗",
       "company": "北京建筑机械化研究院有限公司",
       "brand": "北京建筑机械化研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2IqMRH1E71CQ4hMlJz3nQckd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2V6ZYZ4oJkFH1git4N2Whgsu.png",
       "company_tags": [
         "soe"
       ],
@@ -133,14 +375,14 @@
       ],
       "posted_at": "2026-12-25T05:39:20",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-27T19:08:58.537064"
+      "last_seen_at": "2026-12-28T19:09:13.404338"
     },
     {
       "id": 1225423,
       "title": "机械设计岗",
       "company": "北京建筑机械化研究院有限公司",
       "brand": "北京建筑机械化研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2IqMRH1E71CQ4hMlJz3nQckd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2V6ZYZ4oJkFH1git4N2Whgsu.png",
       "company_tags": [
         "soe"
       ],
@@ -191,14 +433,14 @@
       ],
       "posted_at": "2026-12-25T05:33:24",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-27T19:08:58.537064"
+      "last_seen_at": "2026-12-28T19:09:13.404338"
     },
     {
       "id": 1225425,
       "title": "机械设计岗",
       "company": "北京建筑机械化研究院有限公司",
       "brand": "北京建筑机械化研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2IqMRH1E71CQ4hMlJz3nQckd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2V6ZYZ4oJkFH1git4N2Whgsu.png",
       "company_tags": [
         "soe"
       ],
@@ -248,14 +490,14 @@
       ],
       "posted_at": "2026-12-25T05:32:28",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-27T19:08:58.537064"
+      "last_seen_at": "2026-12-28T19:09:13.404338"
     },
     {
       "id": 1225428,
       "title": "机械设计工程师",
       "company": "北京建筑机械化研究院有限公司",
       "brand": "北京建筑机械化研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2IqMRH1E71CQ4hMlJz3nQckd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2V6ZYZ4oJkFH1git4N2Whgsu.png",
       "company_tags": [
         "soe"
       ],
@@ -305,14 +547,14 @@
       ],
       "posted_at": "2026-12-25T05:31:20",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-27T19:08:58.537064"
+      "last_seen_at": "2026-12-28T19:09:13.404338"
     },
     {
       "id": 1225413,
       "title": "机械工程师",
       "company": "北京建筑机械化研究院有限公司",
       "brand": "北京建筑机械化研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2IqMRH1E71CQ4hMlJz3nQckd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2V6ZYZ4oJkFH1git4N2Whgsu.png",
       "company_tags": [
         "soe"
       ],
@@ -361,7 +603,7 @@
       ],
       "posted_at": "2026-12-25T05:29:59",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-27T19:08:58.537064"
+      "last_seen_at": "2026-12-28T19:09:13.404338"
     },
     {
       "id": 1225437,
@@ -415,7 +657,7 @@
       "skills": [],
       "posted_at": "2026-12-25T01:39:32",
       "first_seen_at": "2026-12-25T19:08:21.316355",
-      "last_seen_at": "2026-12-27T19:10:07.654361"
+      "last_seen_at": "2026-12-28T19:10:21.011622"
     },
     {
       "id": 1225432,
@@ -471,7 +713,7 @@
       "skills": [],
       "posted_at": "2026-12-25T01:39:32",
       "first_seen_at": "2026-12-25T19:07:49.954702",
-      "last_seen_at": "2026-12-27T19:09:08.284201"
+      "last_seen_at": "2026-12-28T19:09:09.082203"
     },
     {
       "id": 1225396,
@@ -533,7 +775,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:06:00.492788",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1225395,
@@ -590,7 +832,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:06:00.492788",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1225393,
@@ -648,7 +890,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:06:00.492788",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1225392,
@@ -712,7 +954,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:06:00.492788",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1225389,
@@ -783,7 +1025,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:06:00.492788",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1225163,
@@ -848,14 +1090,14 @@
       ],
       "posted_at": "2026-12-24T07:46:21",
       "first_seen_at": "2026-12-24T22:16:43.861376",
-      "last_seen_at": "2026-12-27T22:16:28.335421"
+      "last_seen_at": "2026-12-28T22:16:40.469154"
     },
     {
       "id": 1224473,
       "title": "储备 流体系统连接件应用研究工程师(密封件方向)",
       "company": "中国航空综合技术研究所",
       "brand": "中国航空综合技术研究所",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4ejxnU11HcF13iPfbWIrAR7.png",
       "company_tags": [],
       "url": "https://avichr.zhiye.com/campus/detail?jobAdId=ec268d30-79bf-43d8-b5a8-557cedc02ffd",
       "status": "open",
@@ -904,7 +1146,7 @@
       ],
       "posted_at": "2026-12-24T07:28:11",
       "first_seen_at": "2026-12-24T20:34:46.337677",
-      "last_seen_at": "2026-12-27T19:49:16.771954"
+      "last_seen_at": "2026-12-28T20:19:27.702364"
     },
     {
       "id": 1225104,
@@ -972,14 +1214,14 @@
       ],
       "posted_at": "2026-12-24T03:32:38",
       "first_seen_at": "2026-12-24T22:04:23.936402",
-      "last_seen_at": "2026-12-27T21:54:34.309075"
+      "last_seen_at": "2026-12-28T22:04:25.875601"
     },
     {
       "id": 1224147,
       "title": "2027届管培生-工艺技术岗",
       "company": "恒瑞医疗",
       "brand": "恒瑞医疗",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2X5D0J2EPqdB3XbeB02maNbZ.ico",
       "company_tags": [
         "foreign"
       ],
@@ -1031,7 +1273,7 @@
       ],
       "posted_at": "2026-12-24T03:25:13",
       "first_seen_at": "2026-12-24T19:55:56.718790",
-      "last_seen_at": "2026-12-27T20:51:16.507993"
+      "last_seen_at": "2026-12-28T19:57:26.648267"
     },
     {
       "id": 1225108,
@@ -1083,14 +1325,14 @@
       ],
       "posted_at": "2026-12-24T03:13:59",
       "first_seen_at": "2026-12-24T22:04:23.936402",
-      "last_seen_at": "2026-12-27T21:54:34.309075"
+      "last_seen_at": "2026-12-28T22:04:25.875601"
     },
     {
       "id": 1224711,
       "title": "声学设计工程师",
       "company": "中国家用电器研究院",
       "brand": "中国家用电器研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/129eXH1QdGpe1nhjDk4vYXCm.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=232810821292464382",
       "status": "open",
@@ -1136,7 +1378,7 @@
       ],
       "posted_at": "2026-12-24T02:07:42",
       "first_seen_at": "2026-12-24T20:56:23.349977",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1224853,
@@ -1196,7 +1438,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T20:56:23.349977",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1223879,
@@ -1254,7 +1496,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:21:40.460756",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1223671,
@@ -1310,7 +1552,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:08:44.883496",
-      "last_seen_at": "2026-12-27T19:08:38.876111"
+      "last_seen_at": "2026-12-28T19:08:50.686983"
     },
     {
       "id": 1223319,
@@ -1393,7 +1635,7 @@
       ],
       "posted_at": "2026-12-23T08:13:52",
       "first_seen_at": "2026-12-23T21:42:45.861047",
-      "last_seen_at": "2026-12-27T21:36:34.606698"
+      "last_seen_at": "2026-12-28T21:45:41.347268"
     },
     {
       "id": 1221977,
@@ -1447,7 +1689,7 @@
       "skills": [],
       "posted_at": "2026-12-23T06:15:43",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1221859,
@@ -1501,7 +1743,7 @@
       "skills": [],
       "posted_at": "2026-12-23T06:15:43",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1222405,
@@ -1560,7 +1802,7 @@
       ],
       "posted_at": "2026-12-23T03:38:11",
       "first_seen_at": "2026-12-23T20:01:07.892966",
-      "last_seen_at": "2026-12-27T21:14:22.054320"
+      "last_seen_at": "2026-12-28T20:08:12.029307"
     },
     {
       "id": 1222959,
@@ -1611,7 +1853,7 @@
       ],
       "posted_at": "2026-12-23T01:10:25",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1223888,
@@ -1667,7 +1909,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-24T19:21:40.460756",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1223025,
@@ -1721,7 +1963,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1223024,
@@ -1768,7 +2010,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1223023,
@@ -1820,7 +2062,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1222013,
@@ -1869,7 +2111,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1222012,
@@ -1931,7 +2173,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1222005,
@@ -1980,7 +2222,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1222003,
@@ -2034,7 +2276,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1221995,
@@ -2083,7 +2325,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1221486,
@@ -2142,7 +2384,7 @@
       ],
       "posted_at": "2026-12-22T05:46:53",
       "first_seen_at": "2026-12-22T22:36:46.240717",
-      "last_seen_at": "2026-12-27T22:40:26.612507"
+      "last_seen_at": "2026-12-28T22:38:50.250996"
     },
     {
       "id": 1221087,
@@ -2209,14 +2451,14 @@
       ],
       "posted_at": "2026-12-22T02:13:26",
       "first_seen_at": "2026-12-22T20:56:22.167797",
-      "last_seen_at": "2026-12-27T20:30:23.149407"
+      "last_seen_at": "2026-12-28T20:58:23.144877"
     },
     {
       "id": 1219837,
       "title": "产品设计工程师",
       "company": "宝武镁业科技股份有限公司",
       "brand": "宝武镁业科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1dmdk9Ninlb1DLDKpnHgp0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4avAZE2tmTBhwFTlrtN3iP.png",
       "company_tags": [
         "listed"
       ],
@@ -2268,14 +2510,14 @@
       ],
       "posted_at": "2026-12-22T00:00:00",
       "first_seen_at": "2026-12-22T19:08:59.054862",
-      "last_seen_at": "2026-12-27T19:06:41.363580"
+      "last_seen_at": "2026-12-28T19:06:49.074775"
     },
     {
       "id": 1220626,
       "title": "泵研发工程师（需要经常出差）",
       "company": "杭州杭氧工装泵阀有限公司",
       "brand": "杭州杭氧工装泵阀",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/35hwca3uTVx813twiDgvoa0.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ldOLGozfvz45QiaR2jmqFX.png",
       "company_tags": [
         "foreign"
       ],
@@ -2324,7 +2566,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1220613,
@@ -2381,7 +2623,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1220134,
@@ -2434,7 +2676,7 @@
       "skills": [],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:29:06.612169",
-      "last_seen_at": "2026-12-27T19:30:26.138710"
+      "last_seen_at": "2026-12-28T19:31:06.088597"
     },
     {
       "id": 1219889,
@@ -2486,7 +2728,7 @@
       "skills": [],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:17:23.801958",
-      "last_seen_at": "2026-12-27T19:19:58.364351"
+      "last_seen_at": "2026-12-28T19:19:22.926143"
     },
     {
       "id": 1218034,
@@ -2535,14 +2777,14 @@
       ],
       "posted_at": "2026-12-21T09:39:34",
       "first_seen_at": "2026-12-21T19:45:54.071930",
-      "last_seen_at": "2026-12-27T20:41:18.115202"
+      "last_seen_at": "2026-12-28T19:51:31.857431"
     },
     {
       "id": 1218014,
       "title": "结构工程师（冰箱冷柜产品）(J10609)",
       "company": "澳柯玛",
       "brand": "澳柯玛",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fnbVM48sT5T2sBaqt1d9uZU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2596,14 +2838,14 @@
       ],
       "posted_at": "2026-12-21T09:13:24",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-27T19:37:09.046413"
+      "last_seen_at": "2026-12-28T20:05:13.164560"
     },
     {
       "id": 1218018,
       "title": "结构工程师（商用电器产品）(J10611)",
       "company": "澳柯玛",
       "brand": "澳柯玛",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fnbVM48sT5T2sBaqt1d9uZU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2657,7 +2899,7 @@
       ],
       "posted_at": "2026-12-21T09:02:49",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-27T19:37:09.046413"
+      "last_seen_at": "2026-12-28T20:05:13.164560"
     },
     {
       "id": 1219170,
@@ -2709,7 +2951,7 @@
       "skills": [],
       "posted_at": "2026-12-21T08:19:12",
       "first_seen_at": "2026-12-21T21:18:22.060533",
-      "last_seen_at": "2026-12-27T21:02:46.017947"
+      "last_seen_at": "2026-12-28T21:28:44.330566"
     },
     {
       "id": 1217863,
@@ -2766,14 +3008,14 @@
       ],
       "posted_at": "2026-12-21T08:00:37",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-27T19:29:11.565097"
+      "last_seen_at": "2026-12-28T19:29:32.070750"
     },
     {
       "id": 1218030,
       "title": "模具工程师(J10631)",
       "company": "澳柯玛",
       "brand": "澳柯玛",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fnbVM48sT5T2sBaqt1d9uZU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2834,7 +3076,7 @@
       ],
       "posted_at": "2026-12-21T07:42:42",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-27T19:37:09.046413"
+      "last_seen_at": "2026-12-28T20:05:13.164560"
     },
     {
       "id": 1217873,
@@ -2890,7 +3132,7 @@
       ],
       "posted_at": "2026-12-21T07:10:00",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-27T19:29:11.565097"
+      "last_seen_at": "2026-12-28T19:29:32.070750"
     },
     {
       "id": 1217375,
@@ -2946,7 +3188,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:00:56",
       "first_seen_at": "2026-12-21T19:07:52.170362",
-      "last_seen_at": "2026-12-27T19:10:07.654361"
+      "last_seen_at": "2026-12-28T19:10:21.011622"
     },
     {
       "id": 1218218,
@@ -3003,7 +3245,7 @@
       ],
       "posted_at": "2026-12-21T01:40:07",
       "first_seen_at": "2026-12-21T19:59:10.677526",
-      "last_seen_at": "2026-12-27T19:51:06.523278"
+      "last_seen_at": "2026-12-28T20:21:12.389399"
     },
     {
       "id": 1219276,
@@ -3067,7 +3309,7 @@
       ],
       "posted_at": "2026-12-21T01:09:51",
       "first_seen_at": "2026-12-21T21:44:23.193111",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1218109,
@@ -3138,7 +3380,7 @@
       ],
       "posted_at": "2026-12-20T18:19:51",
       "first_seen_at": "2026-12-21T19:54:58.338691",
-      "last_seen_at": "2026-12-27T19:13:17.328710"
+      "last_seen_at": "2026-12-28T19:52:59.691295"
     },
     {
       "id": 1217359,
@@ -3190,7 +3432,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-27T19:09:06.882441"
+      "last_seen_at": "2026-12-28T19:09:14.365257"
     },
     {
       "id": 1217353,
@@ -3242,7 +3484,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-27T19:09:06.882441"
+      "last_seen_at": "2026-12-28T19:09:14.365257"
     },
     {
       "id": 1217305,
@@ -3299,7 +3541,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1217304,
@@ -3359,7 +3601,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1217282,
@@ -3416,7 +3658,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1218981,
@@ -3466,7 +3708,7 @@
       ],
       "posted_at": "2026-12-20T03:16:08",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1217043,
@@ -3524,7 +3766,7 @@
       ],
       "posted_at": "2026-12-19T01:07:25",
       "first_seen_at": "2026-12-19T21:34:48.910832",
-      "last_seen_at": "2026-12-27T21:36:24.868158"
+      "last_seen_at": "2026-12-28T21:45:31.551610"
     },
     {
       "id": 1215184,
@@ -3579,7 +3821,7 @@
       ],
       "posted_at": "2026-12-18T06:57:49",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-27T19:08:47.818152"
+      "last_seen_at": "2026-12-28T19:09:01.566320"
     },
     {
       "id": 1215185,
@@ -3635,7 +3877,7 @@
       ],
       "posted_at": "2026-12-18T06:57:01",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-27T19:08:47.818152"
+      "last_seen_at": "2026-12-28T19:09:01.566320"
     },
     {
       "id": 1215225,
@@ -3700,7 +3942,7 @@
       ],
       "posted_at": "2026-12-18T03:44:50",
       "first_seen_at": "2026-12-18T19:11:18.570246",
-      "last_seen_at": "2026-12-27T19:12:51.569375"
+      "last_seen_at": "2026-12-28T19:13:23.108267"
     },
     {
       "id": 1215199,
@@ -3761,7 +4003,7 @@
       ],
       "posted_at": "2026-12-18T03:44:50",
       "first_seen_at": "2026-12-18T19:07:24.930812",
-      "last_seen_at": "2026-12-27T19:09:06.882441"
+      "last_seen_at": "2026-12-28T19:09:14.365257"
     },
     {
       "id": 1215685,
@@ -3816,7 +4058,7 @@
       ],
       "posted_at": "2026-12-18T01:19:00",
       "first_seen_at": "2026-12-18T19:43:18.763803",
-      "last_seen_at": "2026-12-27T20:28:20.783090"
+      "last_seen_at": "2026-12-28T19:45:22.423094"
     },
     {
       "id": 1215137,
@@ -3870,11 +4112,12 @@
         "港口机械的基本结构和工作原理",
         "机械设计基础（如钢结构、传动系统）",
         "泵、风机、压缩机等机械工作原理",
-        "技术报告或文件归档"
+        "撰写技术报告",
+        "文件归档"
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:06:40.458132",
-      "last_seen_at": "2026-12-27T19:09:05.013687"
+      "last_seen_at": "2026-12-28T19:10:17.171770"
     },
     {
       "id": 1215114,
@@ -3922,18 +4165,15 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "AutoCAD",
-        "Solidworks",
-        "PLC编程工具",
+        "专业相关软件（AutoCAD、Solidworks、PLC编程工具）",
         "港口机械的基本结构和工作原理",
         "机械设计基础（如钢结构、传动系统）",
         "泵、风机、压缩机等机械工作原理",
-        "技术报告撰写",
-        "文件归档"
+        "技术报告或文件归档"
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:11:30.557471"
     },
     {
       "id": 1215023,
@@ -3982,7 +4222,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:01:20.572970",
-      "last_seen_at": "2026-12-27T19:01:22.986056"
+      "last_seen_at": "2026-12-28T19:01:27.737079"
     },
     {
       "id": 1215022,
@@ -4033,7 +4273,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:01:20.572970",
-      "last_seen_at": "2026-12-27T19:01:22.986056"
+      "last_seen_at": "2026-12-28T19:01:27.737079"
     },
     {
       "id": 1213212,
@@ -4087,7 +4327,7 @@
       ],
       "posted_at": "2026-12-17T08:42:43",
       "first_seen_at": "2026-12-17T19:07:16.595988",
-      "last_seen_at": "2026-12-27T19:10:07.654361"
+      "last_seen_at": "2026-12-28T19:10:21.011622"
     },
     {
       "id": 1213161,
@@ -4144,7 +4384,7 @@
       ],
       "posted_at": "2026-12-17T03:03:53",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-27T19:08:08.044351"
+      "last_seen_at": "2026-12-28T19:08:18.022101"
     },
     {
       "id": 1213431,
@@ -4201,7 +4441,7 @@
       "skills": [],
       "posted_at": "2026-12-16T22:49:44.654000",
       "first_seen_at": "2026-12-17T19:16:10.024398",
-      "last_seen_at": "2026-12-27T19:22:57.596254"
+      "last_seen_at": "2026-12-28T19:22:27.911712"
     },
     {
       "id": 1214104,
@@ -4256,7 +4496,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1214103,
@@ -4307,14 +4547,14 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1212528,
       "title": "【27届】结构工程师（液冷）",
       "company": "软通动力",
       "brand": "软通动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGkiisLg7o39aBV83S2NMc.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4365,14 +4605,14 @@
       ],
       "posted_at": "2026-12-16T09:48:47",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-27T21:02:23.541086"
+      "last_seen_at": "2026-12-28T21:00:25.063833"
     },
     {
       "id": 1212530,
       "title": "【27届】散热工程师（风冷）",
       "company": "软通动力",
       "brand": "软通动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGkiisLg7o39aBV83S2NMc.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4425,14 +4665,14 @@
       ],
       "posted_at": "2026-12-16T09:48:42",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-27T21:02:23.541086"
+      "last_seen_at": "2026-12-28T21:00:25.063833"
     },
     {
       "id": 1212531,
       "title": "【27届】结构工程师（风冷）",
       "company": "软通动力",
       "brand": "软通动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGkiisLg7o39aBV83S2NMc.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4485,7 +4725,7 @@
       ],
       "posted_at": "2026-12-16T09:48:11",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-27T21:02:23.541086"
+      "last_seen_at": "2026-12-28T21:00:25.063833"
     },
     {
       "id": 1212498,
@@ -4537,14 +4777,14 @@
       "skills": [],
       "posted_at": "2026-12-16T06:39:45",
       "first_seen_at": "2026-12-16T20:53:57.558013",
-      "last_seen_at": "2026-12-27T22:17:34.733129"
+      "last_seen_at": "2026-12-28T20:31:30.055541"
     },
     {
       "id": 1220082,
       "title": "项目管理员",
       "company": "哈尔滨威尔焊接有限责任公司",
       "brand": "哈尔滨威尔焊接",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3YxutnyjSIJ2vSRq0pP3Ey.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VBnvj3E2SEM12tifI3w5x2a.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -4594,7 +4834,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-22T19:25:24.986389",
-      "last_seen_at": "2026-12-27T19:27:14.855488"
+      "last_seen_at": "2026-12-28T19:27:25.507832"
     },
     {
       "id": 1212786,
@@ -4648,14 +4888,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T21:11:52.200198",
-      "last_seen_at": "2026-12-27T21:23:01.335658"
+      "last_seen_at": "2026-12-28T20:50:37.209888"
     },
     {
       "id": 1211498,
       "title": "产品技术开发",
       "company": "哈尔滨威尔焊接有限责任公司",
       "brand": "哈尔滨威尔焊接",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3YxutnyjSIJ2vSRq0pP3Ey.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VBnvj3E2SEM12tifI3w5x2a.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -4705,14 +4945,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:25:20.850785",
-      "last_seen_at": "2026-12-27T19:27:14.855488"
+      "last_seen_at": "2026-12-28T19:27:25.507832"
     },
     {
       "id": 1211204,
       "title": "产品技术开发",
       "company": "哈尔滨威尔焊接有限责任公司",
       "brand": "哈尔滨威尔焊接",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3YxutnyjSIJ2vSRq0pP3Ey.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VBnvj3E2SEM12tifI3w5x2a.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -4761,7 +5001,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:07:59.660589",
-      "last_seen_at": "2026-12-27T19:10:34.220238"
+      "last_seen_at": "2026-12-28T19:10:48.785883"
     },
     {
       "id": 1210304,
@@ -4811,7 +5051,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1209288,
@@ -4865,7 +5105,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1209287,
@@ -4919,7 +5159,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1209283,
@@ -4972,7 +5212,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1209273,
@@ -5023,7 +5263,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1209270,
@@ -5097,7 +5337,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1210404,
@@ -5144,7 +5384,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1210326,
@@ -5221,7 +5461,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1210135,
@@ -5278,7 +5518,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:46:54.912362",
-      "last_seen_at": "2026-12-27T20:38:47.651991"
+      "last_seen_at": "2026-12-28T20:40:54.446598"
     },
     {
       "id": 1207569,
@@ -5333,14 +5573,14 @@
       ],
       "posted_at": "2026-12-14T07:18:57",
       "first_seen_at": "2026-12-14T20:48:20.752598",
-      "last_seen_at": "2026-12-27T20:42:23.605631"
+      "last_seen_at": "2026-12-28T21:10:24.147275"
     },
     {
       "id": 1206209,
       "title": "自动化工程师、数控工艺工程师",
       "company": "中国有研",
       "brand": "中国有研",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wdk2T8IsSk1gWu4c2wJGw.png",
       "company_tags": [
         "soe"
       ],
@@ -5392,14 +5632,14 @@
       ],
       "posted_at": "2026-12-14T07:14:00",
       "first_seen_at": "2026-12-14T19:01:55.158956",
-      "last_seen_at": "2026-12-27T19:02:16.094995"
+      "last_seen_at": "2026-12-28T19:02:33.243238"
     },
     {
       "id": 1206207,
       "title": "焊接工艺工程师",
       "company": "中国有研",
       "brand": "中国有研",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wdk2T8IsSk1gWu4c2wJGw.png",
       "company_tags": [
         "soe"
       ],
@@ -5449,7 +5689,7 @@
       ],
       "posted_at": "2026-12-14T07:14:00",
       "first_seen_at": "2026-12-14T19:01:55.158956",
-      "last_seen_at": "2026-12-27T19:02:16.094995"
+      "last_seen_at": "2026-12-28T19:02:33.243238"
     },
     {
       "id": 1206285,
@@ -5499,7 +5739,7 @@
       "skills": [],
       "posted_at": "2026-12-14T07:05:38",
       "first_seen_at": "2026-12-14T19:05:51.039200",
-      "last_seen_at": "2026-12-27T19:08:51.227795"
+      "last_seen_at": "2026-12-28T19:09:05.005356"
     },
     {
       "id": 1206346,
@@ -5555,7 +5795,7 @@
       "skills": [],
       "posted_at": "2026-12-14T07:04:12",
       "first_seen_at": "2026-12-14T19:09:20.871008",
-      "last_seen_at": "2026-12-27T19:11:28.128499"
+      "last_seen_at": "2026-12-28T19:11:31.881642"
     },
     {
       "id": 1207678,
@@ -5612,7 +5852,7 @@
       ],
       "posted_at": "2026-12-14T06:53:05",
       "first_seen_at": "2026-12-14T20:58:49.943641",
-      "last_seen_at": "2026-12-27T21:00:51.650568"
+      "last_seen_at": "2026-12-28T21:26:51.948866"
     },
     {
       "id": 1206325,
@@ -5671,14 +5911,14 @@
       ],
       "posted_at": "2026-12-14T05:08:45",
       "first_seen_at": "2026-12-14T19:07:45.386490",
-      "last_seen_at": "2026-12-27T19:10:07.654361"
+      "last_seen_at": "2026-12-28T19:10:21.011622"
     },
     {
       "id": 1207624,
       "title": "机械工程师(J12413)",
       "company": "钢研昊普科技有限公司",
       "brand": "钢研昊普科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KFVFx2rvxEZ3GvboY2BDSL5.png",
       "company_tags": [
         "soe"
       ],
@@ -5735,7 +5975,7 @@
       ],
       "posted_at": "2026-12-14T02:23:11",
       "first_seen_at": "2026-12-14T20:52:38.383725",
-      "last_seen_at": "2026-12-27T20:46:43.609122"
+      "last_seen_at": "2026-12-28T21:14:46.000843"
     },
     {
       "id": 1207930,
@@ -5799,7 +6039,7 @@
       ],
       "posted_at": "2026-12-14T02:21:57",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1206489,
@@ -5864,7 +6104,7 @@
       ],
       "posted_at": "2026-12-13T22:34:25",
       "first_seen_at": "2026-12-14T19:16:13.827647",
-      "last_seen_at": "2026-12-27T19:16:44.624672"
+      "last_seen_at": "2026-12-28T19:23:30.149553"
     },
     {
       "id": 1206361,
@@ -5938,7 +6178,7 @@
       ],
       "posted_at": "2026-12-13T22:34:25",
       "first_seen_at": "2026-12-14T19:11:11.080703",
-      "last_seen_at": "2026-12-27T19:14:51.280058"
+      "last_seen_at": "2026-12-28T19:13:36.065184"
     },
     {
       "id": 1206490,
@@ -6015,7 +6255,7 @@
       ],
       "posted_at": "2026-12-13T22:33:00",
       "first_seen_at": "2026-12-14T19:16:13.827647",
-      "last_seen_at": "2026-12-27T19:16:44.624672"
+      "last_seen_at": "2026-12-28T19:23:30.149553"
     },
     {
       "id": 1206362,
@@ -6093,7 +6333,7 @@
       ],
       "posted_at": "2026-12-13T22:33:00",
       "first_seen_at": "2026-12-14T19:11:11.080703",
-      "last_seen_at": "2026-12-27T19:14:51.280058"
+      "last_seen_at": "2026-12-28T19:13:36.065184"
     },
     {
       "id": 1207871,
@@ -6145,7 +6385,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1207870,
@@ -6193,14 +6433,14 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1207900,
       "title": "机械设计研发岗",
       "company": "中国航空工业集团公司沈阳空气动力研究所",
       "brand": "中国航空工业集团公司沈阳空气动力研究所",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Jdq8l2hNjBT3AZ24h2toErR.ico",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230982303591957787",
       "status": "open",
@@ -6256,7 +6496,7 @@
       "skills": [],
       "posted_at": "2026-12-11T11:22:51",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1203501,
@@ -6309,7 +6549,7 @@
       ],
       "posted_at": "2026-12-11T07:51:55",
       "first_seen_at": "2026-12-11T09:43:01.076440",
-      "last_seen_at": "2026-12-27T22:26:33.298153"
+      "last_seen_at": "2026-12-28T22:26:51.012547"
     },
     {
       "id": 1206723,
@@ -6370,7 +6610,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-14T19:22:12.226451",
-      "last_seen_at": "2026-12-27T19:24:30.375227"
+      "last_seen_at": "2026-12-28T19:24:51.086418"
     },
     {
       "id": 1205695,
@@ -6425,7 +6665,7 @@
       ],
       "posted_at": "2026-12-10T11:01:26",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1201575,
@@ -6491,7 +6731,7 @@
       ],
       "posted_at": "2026-12-09T18:36:11.440000",
       "first_seen_at": "2026-12-10T19:04:59.338849",
-      "last_seen_at": "2026-12-27T19:09:06.781602"
+      "last_seen_at": "2026-12-28T19:13:12.113760"
     },
     {
       "id": 1202857,
@@ -6536,7 +6776,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1201917,
@@ -6593,7 +6833,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1201686,
@@ -6653,7 +6893,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:08:45.925694",
-      "last_seen_at": "2026-12-27T19:10:07.654361"
+      "last_seen_at": "2026-12-28T19:10:21.011622"
     },
     {
       "id": 1201659,
@@ -6708,7 +6948,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:08:11.453172",
-      "last_seen_at": "2026-12-27T19:08:38.876111"
+      "last_seen_at": "2026-12-28T19:08:50.686983"
     },
     {
       "id": 1199968,
@@ -6765,7 +7005,7 @@
       ],
       "posted_at": "2026-12-09T10:00:12",
       "first_seen_at": "2026-12-09T20:08:51.434777",
-      "last_seen_at": "2026-12-27T22:29:04.641945"
+      "last_seen_at": "2026-12-28T22:28:23.555917"
     },
     {
       "id": 1201149,
@@ -6838,7 +7078,7 @@
       ],
       "posted_at": "2026-12-09T03:41:48",
       "first_seen_at": "2026-12-09T21:29:13.567691",
-      "last_seen_at": "2026-12-27T22:40:51.826063"
+      "last_seen_at": "2026-12-28T20:41:30.868673"
     },
     {
       "id": 1198800,
@@ -6896,7 +7136,7 @@
       ],
       "posted_at": "2026-12-09T03:41:48",
       "first_seen_at": "2026-12-09T19:05:10.186556",
-      "last_seen_at": "2026-12-27T19:18:58.395284"
+      "last_seen_at": "2026-12-28T19:11:24.818749"
     },
     {
       "id": 1198799,
@@ -7028,7 +7268,7 @@
       ],
       "posted_at": "2026-12-09T02:20:15",
       "first_seen_at": "2026-12-09T20:56:50.452255",
-      "last_seen_at": "2026-12-27T19:57:28.483129"
+      "last_seen_at": "2026-12-28T20:27:24.419108"
     },
     {
       "id": 1200678,
@@ -7080,7 +7320,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:15:08",
       "first_seen_at": "2026-12-09T20:56:50.452255",
-      "last_seen_at": "2026-12-27T19:57:28.483129"
+      "last_seen_at": "2026-12-28T20:27:24.419108"
     },
     {
       "id": 1201192,
@@ -7141,14 +7381,14 @@
       ],
       "posted_at": "2026-12-09T00:48:58",
       "first_seen_at": "2026-12-09T21:35:18.416250",
-      "last_seen_at": "2026-12-27T21:00:51.650568"
+      "last_seen_at": "2026-12-28T21:26:51.948866"
     },
     {
       "id": 1196490,
       "title": "产品技术（工艺设计）【沪东重机本部）",
       "company": "沪东重机有限公司",
       "brand": "沪东重机",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1D9wqO2qa5wE28JJ263V1lo.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3HVj2u2WafEl3EtvOw1CJKjr.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230514517665121204",
       "status": "open",
@@ -7194,14 +7434,14 @@
       ],
       "posted_at": "2026-12-08T05:55:56",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-27T19:08:53.880972"
+      "last_seen_at": "2026-12-28T19:09:08.848721"
     },
     {
       "id": 1196494,
       "title": "产品技术（工艺设计）【上海临港】",
       "company": "沪东重机有限公司",
       "brand": "沪东重机",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1D9wqO2qa5wE28JJ263V1lo.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3HVj2u2WafEl3EtvOw1CJKjr.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230514360210949051",
       "status": "open",
@@ -7248,14 +7488,14 @@
       ],
       "posted_at": "2026-12-08T05:54:22",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-27T19:08:53.880972"
+      "last_seen_at": "2026-12-28T19:09:08.848721"
     },
     {
       "id": 1196495,
       "title": "产品技术（工艺设计）【上海临港】",
       "company": "沪东重机有限公司",
       "brand": "沪东重机",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1D9wqO2qa5wE28JJ263V1lo.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3HVj2u2WafEl3EtvOw1CJKjr.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230514336001426356",
       "status": "open",
@@ -7301,14 +7541,14 @@
       ],
       "posted_at": "2026-12-08T05:54:08",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-27T19:08:53.880972"
+      "last_seen_at": "2026-12-28T19:09:08.848721"
     },
     {
       "id": 1196502,
       "title": "产品技术（工艺设计）【江苏镇江】",
       "company": "沪东重机有限公司",
       "brand": "沪东重机",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1D9wqO2qa5wE28JJ263V1lo.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3HVj2u2WafEl3EtvOw1CJKjr.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230514090416542529",
       "status": "open",
@@ -7354,14 +7594,14 @@
       ],
       "posted_at": "2026-12-08T05:51:41",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-27T19:08:53.880972"
+      "last_seen_at": "2026-12-28T19:09:08.848721"
     },
     {
       "id": 1196504,
       "title": "产品技术（详细设计）【沪东重机本部】",
       "company": "沪东重机有限公司",
       "brand": "沪东重机",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1D9wqO2qa5wE28JJ263V1lo.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3HVj2u2WafEl3EtvOw1CJKjr.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230513961701741377",
       "status": "open",
@@ -7403,7 +7643,7 @@
       ],
       "posted_at": "2026-12-08T05:50:25",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-27T19:08:53.880972"
+      "last_seen_at": "2026-12-28T19:09:08.848721"
     },
     {
       "id": 1200702,
@@ -7461,7 +7701,7 @@
       ],
       "posted_at": "2026-12-08T02:33:25",
       "first_seen_at": "2026-12-09T20:58:24.618397",
-      "last_seen_at": "2026-12-27T20:03:24.511167"
+      "last_seen_at": "2026-12-28T20:32:48.686766"
     },
     {
       "id": 1199088,
@@ -7514,7 +7754,7 @@
       "skills": [],
       "posted_at": "2026-12-08T01:45:04",
       "first_seen_at": "2026-12-09T19:22:52.493713",
-      "last_seen_at": "2026-12-27T22:16:42.544087"
+      "last_seen_at": "2026-12-28T22:17:06.193861"
     },
     {
       "id": 1197008,
@@ -7572,7 +7812,7 @@
       ],
       "posted_at": "2026-12-08T01:35:59.980000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-27T19:24:03.911465"
+      "last_seen_at": "2026-12-28T19:21:39.055812"
     },
     {
       "id": 1198402,
@@ -7623,7 +7863,7 @@
       ],
       "posted_at": "2026-12-08T01:04:32",
       "first_seen_at": "2026-12-08T20:49:57.257777",
-      "last_seen_at": "2026-12-27T22:57:43.934354"
+      "last_seen_at": "2026-12-28T20:45:28.048691"
     },
     {
       "id": 1198212,
@@ -7678,7 +7918,7 @@
       ],
       "posted_at": "2026-12-08T00:48:42.085000",
       "first_seen_at": "2026-12-08T20:37:52.310342",
-      "last_seen_at": "2026-12-27T20:42:24.652260"
+      "last_seen_at": "2026-12-28T20:42:23.306569"
     },
     {
       "id": 1196963,
@@ -7733,7 +7973,7 @@
       ],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:28:12.434694",
-      "last_seen_at": "2026-12-27T19:25:27.312515"
+      "last_seen_at": "2026-12-28T19:17:28.374142"
     },
     {
       "id": 1196533,
@@ -7790,7 +8030,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:59.427995",
-      "last_seen_at": "2026-12-27T19:10:34.220238"
+      "last_seen_at": "2026-12-28T19:10:48.785883"
     },
     {
       "id": 1196480,
@@ -7844,7 +8084,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:15.529836",
-      "last_seen_at": "2026-12-27T19:08:47.818152"
+      "last_seen_at": "2026-12-28T19:09:01.566320"
     },
     {
       "id": 1196344,
@@ -7904,14 +8144,14 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:01:08.559577",
-      "last_seen_at": "2026-12-27T19:01:14.193033"
+      "last_seen_at": "2026-12-28T19:01:18.924353"
     },
     {
       "id": 1197682,
       "title": "光学制造技术开发",
       "company": "智慧星空（上海）工程技术有限公司",
       "brand": "智慧星空工程技术",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44meql2oQD1GOrJC6r1M0E.png",
       "company_tags": [
         "unicorn"
       ],
@@ -7964,7 +8204,7 @@
       ],
       "posted_at": "2026-12-07T12:20:33",
       "first_seen_at": "2026-12-08T20:14:50.307928",
-      "last_seen_at": "2026-12-27T21:32:21.958344"
+      "last_seen_at": "2026-12-28T21:42:23.219976"
     },
     {
       "id": 1194448,
@@ -8032,7 +8272,7 @@
       ],
       "posted_at": "2026-12-07T12:10:01",
       "first_seen_at": "2026-12-07T19:13:52.375008",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1196325,
@@ -8075,7 +8315,7 @@
       "skills": [],
       "posted_at": "2026-12-07T09:44:25",
       "first_seen_at": "2026-12-08T19:01:03.317945",
-      "last_seen_at": "2026-12-27T20:41:10.373909"
+      "last_seen_at": "2026-12-28T19:49:11.363971"
     },
     {
       "id": 1194912,
@@ -8127,7 +8367,7 @@
       ],
       "posted_at": "2026-12-07T07:42:11",
       "first_seen_at": "2026-12-07T19:38:06.430427",
-      "last_seen_at": "2026-12-27T22:57:43.934354"
+      "last_seen_at": "2026-12-28T20:45:28.048691"
     },
     {
       "id": 1194911,
@@ -8179,7 +8419,64 @@
       ],
       "posted_at": "2026-12-07T07:42:11",
       "first_seen_at": "2026-12-07T19:38:06.430427",
-      "last_seen_at": "2026-12-27T22:57:43.934354"
+      "last_seen_at": "2026-12-28T20:45:28.048691"
+    },
+    {
+      "id": 1185452,
+      "title": "研发工程师（仿真方向）",
+      "company": "中国电气装备集团有限公司",
+      "brand": "中国电气装备集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gp5Ea4efjLt1SxTWv3OeXVo.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=7964576&jobid=174382077",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "机械设计/制造",
+      "category_l3": "仿真工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械工程",
+        "材料科学与工程"
+      ],
+      "graduation_requirement": "在校生/应届生",
+      "major_requirement": "电气工程、机械工程、材料科学与工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "仿真、模拟（如ANSYS、COMSOL、ABAQUS等）",
+        "主流有限元软件的专业知识",
+        "电气工程材料化学、材料物理学基础"
+      ],
+      "posted_at": "2026-12-07T00:00:00",
+      "first_seen_at": "2026-12-03T16:09:20.251156",
+      "last_seen_at": "2026-12-28T20:12:14.822020"
     },
     {
       "id": 1194789,
@@ -8244,7 +8541,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:30:15.896949",
-      "last_seen_at": "2026-12-27T19:25:16.923847"
+      "last_seen_at": "2026-12-28T19:25:26.209782"
     },
     {
       "id": 1194636,
@@ -8301,7 +8598,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1194339,
@@ -8355,7 +8652,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:08:07.049129",
-      "last_seen_at": "2026-12-27T19:08:38.876111"
+      "last_seen_at": "2026-12-28T19:08:50.686983"
     },
     {
       "id": 1194307,
@@ -8420,7 +8717,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:05:47.112024",
-      "last_seen_at": "2026-12-27T19:09:06.882441"
+      "last_seen_at": "2026-12-28T19:09:14.365257"
     },
     {
       "id": 1194238,
@@ -8490,7 +8787,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:01:19.053459",
-      "last_seen_at": "2026-12-27T19:01:27.479497"
+      "last_seen_at": "2026-12-28T19:01:32.719627"
     },
     {
       "id": 1193488,
@@ -8545,7 +8842,7 @@
       ],
       "posted_at": "2026-12-04T01:40:43",
       "first_seen_at": "2026-12-04T21:40:49.053853",
-      "last_seen_at": "2026-12-27T23:44:26.421176"
+      "last_seen_at": "2026-12-28T21:05:33.842816"
     },
     {
       "id": 1192631,
@@ -8651,7 +8948,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192740,
@@ -8713,7 +9010,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192731,
@@ -8776,7 +9073,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192717,
@@ -8840,7 +9137,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192716,
@@ -8900,7 +9197,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1191886,
@@ -8949,7 +9246,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:13:55.197634",
-      "last_seen_at": "2026-12-27T19:12:39.767572"
+      "last_seen_at": "2026-12-28T19:13:11.451586"
     },
     {
       "id": 1191885,
@@ -9001,7 +9298,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:13:55.197634",
-      "last_seen_at": "2026-12-27T19:12:39.767572"
+      "last_seen_at": "2026-12-28T19:13:11.451586"
     },
     {
       "id": 1191884,
@@ -9053,7 +9350,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:13:55.197634",
-      "last_seen_at": "2026-12-27T19:12:39.767572"
+      "last_seen_at": "2026-12-28T19:13:11.451586"
     },
     {
       "id": 1191879,
@@ -9102,7 +9399,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:13:55.197634",
-      "last_seen_at": "2026-12-27T19:12:39.767572"
+      "last_seen_at": "2026-12-28T19:13:11.451586"
     },
     {
       "id": 1191878,
@@ -9151,7 +9448,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:13:55.197634",
-      "last_seen_at": "2026-12-27T19:12:39.767572"
+      "last_seen_at": "2026-12-28T19:13:11.451586"
     },
     {
       "id": 1190046,
@@ -9210,7 +9507,7 @@
       ],
       "posted_at": "2026-12-03T09:15:14",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1187473,
@@ -9271,7 +9568,7 @@
       ],
       "posted_at": "2026-12-03T03:48:08",
       "first_seen_at": "2026-12-03T17:37:51.492169",
-      "last_seen_at": "2026-12-27T20:30:23.149407"
+      "last_seen_at": "2026-12-28T20:58:23.144877"
     },
     {
       "id": 1185650,
@@ -9324,7 +9621,7 @@
       "skills": [],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1185649,
@@ -9392,7 +9689,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1185641,
@@ -9447,7 +9744,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1185627,
@@ -9503,7 +9800,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1184028,
@@ -9556,7 +9853,7 @@
       "skills": [],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-27T19:07:31.938811"
+      "last_seen_at": "2026-12-28T19:07:36.599106"
     },
     {
       "id": 1188570,
@@ -9617,7 +9914,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1185009,
@@ -9673,7 +9970,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-27T19:15:05.769698"
+      "last_seen_at": "2026-12-28T19:15:06.306021"
     },
     {
       "id": 1184191,
@@ -9728,14 +10025,14 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:06:09.315116",
-      "last_seen_at": "2026-12-27T19:09:06.882441"
+      "last_seen_at": "2026-12-28T19:09:14.365257"
     },
     {
       "id": 1188610,
       "title": "机械工程师",
       "company": "宁波梅东集装箱码头有限公司",
       "brand": "宁波梅东集装箱码头",
-      "company_logo_url": "https://heihe.17biao.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F3qqX2qFLUT2kMsLgUu8cP.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229609258935652347",
       "status": "open",
@@ -9775,7 +10072,7 @@
       "skills": [],
       "posted_at": "2026-12-02T00:02:50",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1188883,
@@ -9830,7 +10127,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1186093,
@@ -9885,7 +10182,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:34:34.504046",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1186087,
@@ -9937,7 +10234,7 @@
       "skills": [],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:34:34.504046",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1185930,
@@ -9992,7 +10289,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:31:52.110881",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1185925,
@@ -10044,7 +10341,7 @@
       "skills": [],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:31:52.110881",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1184331,
@@ -10101,7 +10398,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:08:26.943678",
-      "last_seen_at": "2026-12-27T19:10:10.342823"
+      "last_seen_at": "2026-12-28T19:10:24.057576"
     },
     {
       "id": 1183960,
@@ -10158,7 +10455,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:04:35.583960",
-      "last_seen_at": "2026-12-27T19:06:53.252597"
+      "last_seen_at": "2026-12-28T19:07:01.453996"
     },
     {
       "id": 1183901,
@@ -10216,7 +10513,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:02:16.837517",
-      "last_seen_at": "2026-12-27T19:01:22.986056"
+      "last_seen_at": "2026-12-28T19:01:27.737079"
     },
     {
       "id": 1186775,
@@ -10270,14 +10567,14 @@
       "skills": [],
       "posted_at": "2026-12-01T11:14:37.071323",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1191056,
       "title": "电芯产线机械工程师",
       "company": "三一集团有限公司",
       "brand": "三一集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Lm0O345sIpt2cXGq44iK2a.png",
       "company_tags": [
         "listed"
       ],
@@ -10325,7 +10622,7 @@
       ],
       "posted_at": "2026-12-01T07:29:51",
       "first_seen_at": "2026-12-03T19:14:58.816270",
-      "last_seen_at": "2026-12-27T22:02:26.003786"
+      "last_seen_at": "2026-12-28T22:08:28.274122"
     },
     {
       "id": 1191021,
@@ -10378,7 +10675,7 @@
       ],
       "posted_at": "2026-12-01T07:29:51",
       "first_seen_at": "2026-12-03T19:13:01.434969",
-      "last_seen_at": "2026-12-27T21:52:31.822279"
+      "last_seen_at": "2026-12-28T22:00:35.190077"
     },
     {
       "id": 1186790,
@@ -10438,7 +10735,7 @@
       ],
       "posted_at": "2026-12-01T06:32:33",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1186795,
@@ -10491,7 +10788,7 @@
       "skills": [],
       "posted_at": "2026-12-01T06:14:14",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1186798,
@@ -10546,7 +10843,7 @@
       ],
       "posted_at": "2026-12-01T06:04:49",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1186799,
@@ -10600,7 +10897,7 @@
       ],
       "posted_at": "2026-12-01T06:02:02",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1186982,
@@ -10656,7 +10953,7 @@
       ],
       "posted_at": "2026-12-01T05:55:37",
       "first_seen_at": "2026-12-03T17:15:28.654541",
-      "last_seen_at": "2026-12-27T20:23:04.249908"
+      "last_seen_at": "2026-12-28T20:50:35.171255"
     },
     {
       "id": 1186803,
@@ -10709,7 +11006,7 @@
       "skills": [],
       "posted_at": "2026-12-01T05:42:58",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1186805,
@@ -10766,7 +11063,7 @@
       ],
       "posted_at": "2026-12-01T05:35:58",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1186806,
@@ -10824,14 +11121,14 @@
       ],
       "posted_at": "2026-12-01T03:55:51",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1188549,
       "title": "方案研发工程师（2027届）",
       "company": "上海电气斯必克工程技术有限公司",
       "brand": "上海电气斯必克工程技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2WMS1Z1WGuOb4ClO4uXE2U.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ibqVP4gRXVP3cxs3g22C4H8.png",
       "company_tags": [
         "foreign"
       ],
@@ -10888,7 +11185,7 @@
       ],
       "posted_at": "2026-12-01T02:30:10",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1184386,
@@ -10935,7 +11232,7 @@
       "skills": [],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:02:13.549051",
-      "last_seen_at": "2026-12-27T19:06:41.363580"
+      "last_seen_at": "2026-12-28T19:06:49.074775"
     },
     {
       "id": 1186555,
@@ -11020,7 +11317,7 @@
       ],
       "posted_at": "2026-11-30T17:48:11.019000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-27T19:38:07.612342"
+      "last_seen_at": "2026-12-28T19:36:33.337016"
     },
     {
       "id": 1186544,
@@ -11106,7 +11403,7 @@
       ],
       "posted_at": "2026-11-30T17:48:11.019000",
       "first_seen_at": "2026-12-03T16:50:58.517172",
-      "last_seen_at": "2026-12-27T19:37:47.345160"
+      "last_seen_at": "2026-12-28T19:36:09.648258"
     },
     {
       "id": 1183400,
@@ -11162,14 +11459,14 @@
       ],
       "posted_at": "2026-11-30T17:17:27",
       "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-27T20:25:20.028026"
+      "last_seen_at": "2026-12-28T20:52:47.128114"
     },
     {
       "id": 1183752,
       "title": "结构工程师（仿真方向）",
       "company": "沛塬电子",
       "brand": "沛塬电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wxTaM2R5jeJ1CDoRiAl9ZC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41NZE2CUXCt2BA77l3KFeMe.png",
       "company_tags": [],
       "url": "https://metapwr.zhiye.com/campus/detail?jobAdId=edc9eb82-dd84-4030-99b6-1bfd7db83e11",
       "status": "open",
@@ -11225,14 +11522,14 @@
       ],
       "posted_at": "2026-11-30T17:08:21",
       "first_seen_at": "2026-11-30T23:16:28.734948",
-      "last_seen_at": "2026-12-27T22:02:12.437278"
+      "last_seen_at": "2026-12-28T22:09:44.415260"
     },
     {
       "id": 1183753,
       "title": "结构工程师（测试治具）",
       "company": "沛塬电子",
       "brand": "沛塬电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wxTaM2R5jeJ1CDoRiAl9ZC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41NZE2CUXCt2BA77l3KFeMe.png",
       "company_tags": [],
       "url": "https://metapwr.zhiye.com/campus/detail?jobAdId=ea76eace-9fa8-47ad-808d-2bf664af749b",
       "status": "open",
@@ -11286,238 +11583,7 @@
       ],
       "posted_at": "2026-11-30T16:57:51",
       "first_seen_at": "2026-11-30T23:16:28.734948",
-      "last_seen_at": "2026-12-27T22:02:12.437278"
-    },
-    {
-      "id": 1183160,
-      "title": "ENGEL常州技术培训生",
-      "company": "恩格尔机械（上海）有限公司",
-      "brand": "恩格尔机械",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1bWuX42X9FFM2Q6XZ22hzEdY.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9528969&jobid=173530737",
-      "status": "open",
-      "cities": [
-        "常州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "常州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "机械设计/制造",
-      "category_l3": "机械工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "机械类",
-        "机械设计制造及其自动化",
-        "高分子材料与工程",
-        "电气类"
-      ],
-      "graduation_requirement": "本科/硕士应届生，机械、电气、液压、高分子材料、工业自动化、或工业软件科学相关专业背景",
-      "major_requirement": "机械、电气、液压、高分子材料、工业自动化、或工业软件科学相关专业背景",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无需经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 10000,
-      "skills": [
-        "机械、电气、液压、高分子材料、工业自动化、或工业软件方面的知识",
-        "阅读简单图纸",
-        "英语读写能力"
-      ],
-      "posted_at": "2026-11-30T16:21:01",
-      "first_seen_at": "2026-11-30T21:37:21.376656",
-      "last_seen_at": "2026-12-22T19:01:09.789775"
-    },
-    {
-      "id": 1183159,
-      "title": "ENGEL上海技术培训生",
-      "company": "恩格尔机械（上海）有限公司",
-      "brand": "恩格尔机械",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1bWuX42X9FFM2Q6XZ22hzEdY.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9528969&jobid=173530738",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "机械设计/制造",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "机械类",
-        "材料成型及控制工程",
-        "机械电子工程",
-        "电气工程及其自动化"
-      ],
-      "graduation_requirement": "应届本科或硕士毕业生，机械设计及其自动化、机械电子工程、电气工程及其自动化、材料成型及控制、流体与动力学等相关专业。",
-      "major_requirement": "应届本科或硕士毕业生，机械设计及其自动化、机械电子工程、电气工程及其自动化、材料成型及控制、流体与动力学等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无需经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6500,
-      "salary_max": 8000,
-      "skills": [
-        "英语听说读写能力",
-        "办公软件",
-        "Word",
-        "Excel",
-        "PowerPoint",
-        "CAD",
-        "工程软件"
-      ],
-      "posted_at": "2026-11-30T16:20:58",
-      "first_seen_at": "2026-11-30T21:37:21.376656",
-      "last_seen_at": "2026-12-22T19:01:09.789775"
-    },
-    {
-      "id": 1205331,
-      "title": "机械工程",
-      "company": "铜陵有色设计研究院有限责任公司",
-      "brand": "铜陵有色设计研究院",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230963457627784471",
-      "status": "open",
-      "cities": [
-        "铜陵"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "安徽",
-          "city": "铜陵"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "机械设计/制造",
-      "category_l3": "机械工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 12000,
-      "skills": [
-        "矿山机械相关知识"
-      ],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
-    },
-    {
-      "id": 1185734,
-      "title": "机械设计（科研）岗",
-      "company": "中煤科工集团北京华宇工程有限公司",
-      "brand": "中煤科工集团北京华宇工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229520128180490229",
-      "status": "open",
-      "cities": [
-        "北京",
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "机械设计/制造",
-      "category_l3": "机械结构工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "机械类",
-        "电子信息类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "机械类、电子信息类等相关专业，硕士及以上学历",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "3D建模",
-        "工程图纸输出",
-        "强度、运动学、热力学等多维度仿真分析"
-      ],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T22:09:44.415260"
     }
   ]
 }
